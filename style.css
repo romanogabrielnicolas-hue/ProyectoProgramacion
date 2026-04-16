@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: white;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 20px;
+    background: #1f1f1f;
+}
+
+/* PERFIL */
+.perfil {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.perfil img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.perfil h1 {
+    font-size: 30px;
+}
+
+.perfil h3 {
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+.perfil p {
+    max-width: 400px;
+    margin: auto;
+}
+
+/* REDES */
+.redes {
+    margin-top: 20px;
+}
+
+.redes a {
+    text-decoration: none;
+    color: white;
+    margin: 10px;
+    padding: 10px 15px;
+    border: 1px solid #4CAF50;
+    border-radius: 5px;
+}
+
+/* PROYECTOS */
+.proyectos {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1f1f1f;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1f1f1f;
+}
